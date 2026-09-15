@@ -6,6 +6,8 @@ Applicativo gestionale web per enti di formazione che sostituisce il registro ca
 
 Case study di [OppenData](https://oppendata.net) — siti web, e-commerce, software su misura e consulenza IT.
 
+![Registro di una lezione con presenze, uscite anticipate e ritardi](docs/registro-lezione.png)
+
 ## Funzionalità
 
 - **Tre ruoli con permessi distinti**
@@ -89,6 +91,8 @@ L'utente amministratore di prova viene creato solo in ambiente di sviluppo.
 Web-based management application for training organisations that replaces the paper attendance register: courses, classes, subjects, lessons and attendance in a single reliable database, with role-based access.
 
 A case study by [OppenData](https://oppendata.net) — websites, e-commerce, custom software and IT consulting.
+
+![Lesson register with attendance, early exits and late arrivals](docs/registro-lezione.png)
 
 ### Features
 
