@@ -1,0 +1,10 @@
+@host = http://localhost:5001
+
+### Login (utente amministratore creato in sviluppo)
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@registro.it",
+  "password": "Admin123!"
+}

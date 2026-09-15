@@ -1,0 +1,17 @@
+# Database PostgreSQL per lo sviluppo locale.
+# Le credenziali corrispondono a quelle di esempio in backend/RegistroPresenze.Api/appsettings.json.
+services:
+  db:
+    image: postgres:16
+    container_name: registro-presenze-db
+    environment:
+      POSTGRES_DB: registro_presenze
+      POSTGRES_USER: registro
+      POSTGRES_PASSWORD: registro_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - registro-presenze-data:/var/lib/postgresql/data
+
+volumes:
+  registro-presenze-data:

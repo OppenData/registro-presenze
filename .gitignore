@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.lscache
+.vs/
+TestResults/
+
+# Configurazioni locali e segreti
+appsettings.*.local.json
+.env
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db

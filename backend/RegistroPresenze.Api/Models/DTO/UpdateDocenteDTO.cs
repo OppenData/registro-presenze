@@ -1,0 +1,9 @@
+namespace RegistroPresenze.Api.Models.DTO;
+
+public class UpdateDocenteDTO
+{
+    public string Nome { get; set; } = string.Empty;
+    public string Cognome { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public bool Attivo { get; set; }
+}
